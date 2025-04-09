@@ -23,4 +23,5 @@ circuit/PorteNON.class
 Fich/DeserialiserCleEnQuBool.class
 circuit/Main.class
 circuit/Sortie.class
+Logique/TestXor.class
 circuit/Constante.class
